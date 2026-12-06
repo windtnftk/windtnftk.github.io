@@ -85,12 +85,67 @@
       </article>
 
       <div class="project-grid">
-        <article class="project-card" aria-labelledby="inventory-title">
-          <div class="card-heading"><span class="project-kicker">DESKTOP / PRODUCTIVITY</span></div>
-          <h3 id="inventory-title">InventoryManager</h3>
-          <p>재고 데이터를 관리하는 WPF 데스크톱 프로그램입니다. C#과 SQLite를 활용했으며, OpenClaw를 이용한 AI 기반 개발 흐름을 경험한 프로젝트입니다.</p>
-          <ul class="tags" aria-label="재고관리 사용 기술"><li>C#</li><li>WPF</li><li>SQLite</li><li>OpenClaw</li></ul>
-          <div class="card-links"><span class="muted">저장소 비공개 · 공개 범위 검토 중</span></div>
+        <article id="openclaw" class="project-card workflow-project" aria-labelledby="workflow-title">
+          <div class="featured-summary">
+            <div>
+              <p class="project-kicker">AI-ASSISTED DEVELOPMENT</p>
+              <h3 id="workflow-title">OpenClaw Development Workflow</h3>
+              <p class="project-description">AI에게 단순히 코드를 요청하는 대신, 역할 분담과 작업 명세, 검증 절차를 통해 개발 결과를 관리하는 환경을 구성했습니다.</p>
+            </div>
+            <a class="text-link" href="https://github.com/windtnftk/windtnftk.github.io/blob/main/docs/openclaw-workflow.md">GitHub / 상세 문서</a>
+          </div>
+          <ul class="tags" aria-label="워크플로 사용 기술"><li>OpenClaw</li><li>Multi-Agent</li><li>Markdown</li><li>Git</li><li>xUnit</li></ul>
+          <figure class="workflow-figure" aria-labelledby="workflow-caption">
+            <div class="workflow-diagram">
+              <div class="workflow-human">
+                <strong>Human</strong>
+                <span>요구사항 정의 · 결과 판단</span>
+              </div>
+              <div class="workflow-down" aria-hidden="true">↓</div>
+              <div class="workflow-main">
+                <strong>Main Agent</strong>
+                <span>작업 명세 작성 · 위임 · 진행 관리</span>
+                <code>SPEC.md</code>
+              </div>
+              <div class="workflow-branches">
+                <div class="workflow-branch">
+                  <span class="workflow-handoff">① 구현 위임 ↓ / 결과 보고 ↑</span>
+                  <div class="workflow-agent">
+                    <strong>Developer Agent</strong>
+                    <span>코드 구현 · 빌드 · 테스트</span>
+                    <code>개발 보고서 · 실행 로그</code>
+                  </div>
+                </div>
+                <div class="workflow-branch">
+                  <span class="workflow-handoff">② 필요 시 검토 위임 ↓ / 판정 ↑</span>
+                  <div class="workflow-agent">
+                    <strong>Reviewer Agent</strong>
+                    <span>명세 대조 · 독립 검증</span>
+                    <code>검토 보고서</code>
+                  </div>
+                </div>
+              </div>
+              <p class="workflow-close">Main Agent가 결과를 종합하고 상태 문서 및 최종 보고서를 갱신</p>
+              <div class="workflow-down" aria-hidden="true">↓</div>
+              <div class="workflow-result">
+                <span class="project-kicker">실제 적용 사례</span>
+                <strong>InventoryManager</strong>
+                <span>C# · WPF · SQLite · EF Core</span>
+              </div>
+            </div>
+            <figcaption id="workflow-caption">Main이 구현을 위임하고 산출물을 확인한 뒤, 필요에 따라 Reviewer에게 독립 검토를 요청하는 문서 기반 개발 흐름입니다.</figcaption>
+          </figure>
+          <dl class="workflow-metrics" aria-label="개발 및 검증 기록">
+            <div><dt>AI 에이전트</dt><dd>3</dd></div>
+            <div><dt>개발·검증 작업 기록</dt><dd>12</dd></div>
+            <div><dt>테스트 통과</dt><dd>101/101</dd></div>
+          </dl>
+          <p class="workflow-evidence">InventoryManager 개발 기록 기준 · 마지막 TSV 기능의 독립 검토에서 빌드 경고 및 오류 0건, 테스트 101개 통과</p>
+          <p class="project-note">역할 분리와 문서 기반 작업 관리를 통해 구현 결과를 추적하고 검토할 수 있도록 구성했습니다. 실제 적용 과정에서는 자동화 테스트로 발견하지 못한 요구사항 불일치도 별도의 검토를 통해 확인했습니다.</p>
+          <div class="workflow-links">
+            <a class="text-link" href="https://github.com/windtnftk/windtnftk.github.io/blob/main/docs/openclaw-workflow.md">시스템 구성 및 개발 과정</a>
+            <a class="text-link" href="https://github.com/windtnftk/InventoryManager#readme">InventoryManager / GitHub</a>
+          </div>
         </article>
         <!-- 실제 결과물이 생기면 여기에 project-card를 추가한다. -->
       </div>
