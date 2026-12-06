@@ -5,7 +5,7 @@
 - 포트폴리오: https://windtnftk.github.io/
 - 주요 관심 분야: C#/.NET, 서버·클라이언트 개발, 네트워크 프로그래밍
 - 대표 프로젝트: [Multiplayer Omok](https://github.com/windtnftk/OmokRepo)
-- InventoryManager: C# WPF / SQLite 기반 재고관리 프로그램 (현재 비공개)
+- [OpenClaw Development Workflow](docs/openclaw-workflow.md): 문서 기반 멀티 에이전트 개발 환경 구성 및 InventoryManager 적용 사례 ([결과물 저장소](https://github.com/windtnftk/InventoryManager))
 
 ## 사이트 구성
 
