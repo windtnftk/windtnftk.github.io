@@ -11,7 +11,7 @@
   <meta property="og:title" content="한찬휘 | 개발자 포트폴리오">
   <meta property="og:description" content="컴퓨터공학을 공부하며 서버와 클라이언트 개발 경험을 쌓고 있습니다.">
   <meta property="og:url" content="https://windtnftk.github.io/">
-  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/style.css?v=20261206-3">
   <script src="./js/main.js" defer></script>
 </head>
 <body>
@@ -89,61 +89,25 @@
           <div class="featured-summary">
             <div>
               <p class="project-kicker">AI-ASSISTED DEVELOPMENT</p>
-              <h3 id="workflow-title">OpenClaw Development Workflow</h3>
-              <p class="project-description">AI에게 단순히 코드를 요청하는 대신, 역할 분담과 작업 명세, 검증 절차를 통해 개발 결과를 관리하는 환경을 구성했습니다.</p>
+              <h3 id="workflow-title">OpenClaw Workflow</h3>
+              <p class="project-description">멀티 에이전트 협업 환경을 구성하고, InventoryManager의 개발·검증 과정에 적용했습니다.</p>
             </div>
-            <a class="text-link" href="https://github.com/windtnftk/windtnftk.github.io/blob/main/docs/openclaw-workflow.md">GitHub / 상세 문서</a>
           </div>
           <ul class="tags" aria-label="워크플로 사용 기술"><li>OpenClaw</li><li>Multi-Agent</li><li>Markdown</li><li>Git</li><li>xUnit</li></ul>
-          <figure class="workflow-figure" aria-labelledby="workflow-caption">
+          <figure class="workflow-figure">
             <div class="workflow-diagram">
-              <div class="workflow-human">
-                <strong>Human</strong>
-                <span>요구사항 정의 · 결과 판단</span>
-              </div>
-              <div class="workflow-down" aria-hidden="true">↓</div>
-              <div class="workflow-main">
-                <strong>Main Agent</strong>
-                <span>작업 명세 작성 · 위임 · 진행 관리</span>
-                <code>SPEC.md</code>
-              </div>
-              <div class="workflow-branches">
-                <div class="workflow-branch">
-                  <span class="workflow-handoff">① 구현 위임 ↓ / 결과 보고 ↑</span>
-                  <div class="workflow-agent">
-                    <strong>Developer Agent</strong>
-                    <span>코드 구현 · 빌드 · 테스트</span>
-                    <code>개발 보고서 · 실행 로그</code>
-                  </div>
-                </div>
-                <div class="workflow-branch">
-                  <span class="workflow-handoff">② 필요 시 검토 위임 ↓ / 판정 ↑</span>
-                  <div class="workflow-agent">
-                    <strong>Reviewer Agent</strong>
-                    <span>명세 대조 · 독립 검증</span>
-                    <code>검토 보고서</code>
-                  </div>
-                </div>
-              </div>
-              <p class="workflow-close">Main Agent가 결과를 종합하고 상태 문서 및 최종 보고서를 갱신</p>
-              <div class="workflow-down" aria-hidden="true">↓</div>
-              <div class="workflow-result">
-                <span class="project-kicker">실제 적용 사례</span>
-                <strong>InventoryManager</strong>
-                <span>C# · WPF · SQLite · EF Core</span>
-              </div>
+              <img class="workflow-visual workflow-visual-wide" src="./assets/images/openclaw-workflow-v2.svg" alt="사용자가 요구사항을 전달하면 Main Agent가 작업을 명세화하고 Developer에게 구현을, 필요 시 Reviewer에게 독립 검토를 위임합니다. Main이 결과와 판정을 종합해 InventoryManager 개발에 적용합니다." width="760" height="356">
+              <img class="workflow-visual workflow-visual-mobile" src="./assets/images/openclaw-workflow-mobile-v2.svg" alt="사용자, Main, Developer, Reviewer 에이전트의 역할과 InventoryManager 적용 흐름" width="360" height="378">
             </div>
-            <figcaption id="workflow-caption">Main이 구현을 위임하고 산출물을 확인한 뒤, 필요에 따라 Reviewer에게 독립 검토를 요청하는 문서 기반 개발 흐름입니다.</figcaption>
           </figure>
           <dl class="workflow-metrics" aria-label="개발 및 검증 기록">
             <div><dt>AI 에이전트</dt><dd>3</dd></div>
-            <div><dt>개발·검증 작업 기록</dt><dd>12</dd></div>
+            <div><dt>개발·검증 작업</dt><dd>12</dd></div>
             <div><dt>테스트 통과</dt><dd>101/101</dd></div>
           </dl>
-          <p class="workflow-evidence">InventoryManager 개발 기록 기준 · 마지막 TSV 기능의 독립 검토에서 빌드 경고 및 오류 0건, 테스트 101개 통과</p>
-          <p class="project-note">역할 분리와 문서 기반 작업 관리를 통해 구현 결과를 추적하고 검토할 수 있도록 구성했습니다. 실제 적용 과정에서는 자동화 테스트로 발견하지 못한 요구사항 불일치도 별도의 검토를 통해 확인했습니다.</p>
+          <p class="workflow-evidence">InventoryManager 개발 기록 기준 · 마지막 TSV 기능 검토 결과</p>
           <div class="workflow-links">
-            <a class="text-link" href="https://github.com/windtnftk/windtnftk.github.io/blob/main/docs/openclaw-workflow.md">시스템 구성 및 개발 과정</a>
+            <a class="text-link" href="https://github.com/windtnftk/windtnftk.github.io/blob/main/docs/openclaw-workflow.md">상세 문서 보기</a>
             <a class="text-link" href="https://github.com/windtnftk/InventoryManager#readme">InventoryManager / GitHub</a>
           </div>
         </article>

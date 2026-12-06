@@ -109,43 +109,32 @@ h2 { font-size: clamp(1.8rem, 3vw, 2.2rem); letter-spacing: -.035em; }
   *, *::before, *::after { transition: none !important; }
 }
 
-/* OpenClaw: 프로젝트 카드 내부에서만 적용되는 반응형 구성도 */
+/* OpenClaw project: responsive self-contained SVG + concise results */
 .project-grid > .workflow-project { grid-column: 1 / -1; padding: 36px; border-radius: 10px; }
-.workflow-project .featured-summary h3 { margin: 10px 0 16px; font-size: clamp(1.5rem, 3vw, 1.875rem); }
+.workflow-project .featured-summary h3 { margin: 10px 0 12px; font-size: clamp(1.5rem, 3vw, 1.875rem); }
 .workflow-figure { margin: 0; }
-.workflow-diagram { background: #0c1423; border: 1px solid var(--border); border-radius: 6px; padding: clamp(16px, 3vw, 32px); text-align: center; display: grid; justify-items: center; gap: 10px; }
-.workflow-human, .workflow-main, .workflow-agent, .workflow-result { display: grid; gap: 3px; justify-items: center; align-content: center; min-width: 0; padding: 12px 16px; background: var(--surface-raised); border: 1px solid var(--border); border-radius: 6px; }
-.workflow-human { width: min(100%, 340px); }
-.workflow-main, .workflow-result { width: min(100%, 420px); background: #142b32; border-color: var(--accent); }
-.workflow-diagram strong { color: var(--text); font-size: 18px; line-height: 1.4; }
-.workflow-main strong, .workflow-result strong { color: var(--accent); }
-.workflow-diagram span:not(.project-kicker), .workflow-diagram code { font-size: 13px; color: var(--muted); line-height: 1.6; }
-.workflow-diagram code { font-family: inherit; color: #c6d3e4; }
-.workflow-down { color: var(--accent); font-size: 24px; line-height: 1; }
-.workflow-branches { width: min(100%, 780px); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; position: relative; }
-.workflow-branch { display: grid; gap: 7px; grid-template-rows: auto 1fr; min-width: 0; }
-.workflow-branch .workflow-handoff { color: var(--accent); font-size: 12px; }
-.workflow-agent { min-height: 104px; }
-.workflow-close { color: var(--muted); border-top: 1px dashed var(--border); padding-top: 12px; width: min(100%, 780px); font-size: 13px; }
-.workflow-figure figcaption { color: var(--muted); font-size: 14px; margin-top: 12px; }
-.workflow-metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 24px; border: 1px solid var(--border); border-radius: 6px; }
-.workflow-metrics > div { display: flex; flex-direction: column-reverse; align-items: center; justify-content: center; gap: 4px; text-align: center; padding: 16px 8px; min-width: 0; }
+.workflow-diagram { background: #0c1423; border: 1px solid var(--border); border-radius: 8px; padding: clamp(12px, 2.6vw, 26px); }
+.workflow-visual { width: 100%; height: auto; display: block; margin-inline: auto; }
+.workflow-visual-wide { max-width: 820px; }
+.workflow-visual-mobile { display: none; max-width: 380px; }
+.workflow-metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 20px; border: 1px solid var(--border); border-radius: 8px; background: #0c1423; }
+.workflow-metrics > div { display: flex; flex-direction: column-reverse; align-items: center; justify-content: center; text-align: center; padding: 18px 8px; gap: 5px; min-width: 0; }
 .workflow-metrics > div + div { border-left: 1px solid var(--border); }
-.workflow-metrics dt { font-size: 13px; color: var(--muted); }
-.workflow-metrics dd { color: var(--accent); font-size: clamp(1.4rem, 3.5vw, 2rem); font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.3; letter-spacing: -.03em; }
-.workflow-project > .workflow-evidence { margin-top: 9px; font-size: 12px; color: var(--muted); }
-.workflow-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 16px; }
+.workflow-metrics dt { color: var(--muted); font-size: 13px; }
+.workflow-metrics dd { color: var(--accent); font-size: clamp(1.3rem, 3.2vw, 2.125rem); font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.25; letter-spacing: -.03em; white-space: nowrap; }
+.workflow-project > .workflow-evidence { color: var(--muted); font-size: 12px; text-align: center; margin-top: 8px; }
+.workflow-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border); }
 @media (max-width: 760px) {
   .project-grid > .workflow-project { padding: 22px; }
 }
-@media (max-width: 520px) {
-  .workflow-branches { grid-template-columns: 1fr; gap: 10px; }
-  .workflow-agent { min-height: 0; }
+@media (max-width: 600px) {
+  .workflow-visual-wide { display: none; }
+  .workflow-visual-mobile { display: block; }
+  .workflow-diagram { padding: 10px; }
   .workflow-metrics dt { font-size: 11px; line-height: 1.4; }
-  .workflow-metrics > div { padding: 12px 5px; }
-  .workflow-diagram strong { font-size: 16px; }
+  .workflow-metrics > div { padding: 12px 4px; }
+  .workflow-metrics dd { font-size: clamp(1rem, 4vw, 1.5rem); }
 }
 @media (max-width: 380px) {
   .project-grid > .workflow-project { padding: 16px; }
-  .workflow-diagram { padding: 12px; }
 }
